@@ -1,0 +1,8 @@
+{
+  "name": "tree-generator",
+  "version": "1.0.0",
+  "description": "Grows realistic trees of 35 species & exports them as .glb",
+  "private": true,
+  "type": "commonjs",
+  "main": "tree-generator.js"
+}
